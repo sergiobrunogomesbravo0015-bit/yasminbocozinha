@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Oi Yasmin</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #0f0f0f;
+      color: white;
+      text-align: center;
+    }
+
+    .pagina {
+      display: none;
+      padding: 50px;
+    }
+
+    .ativa {
+      display: block;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    button {
+      padding: 12px 25px;
+      border: none;
+      background: #ff4d6d;
+      color: white;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Página 1 -->
+  <div id="pagina1" class="pagina ativa">
+    <h1>Oi Yasmin 💖</h1>
+    <button onclick="irParaPagina2()">Clica aqui porrinha</button>
+  </div>
+
+  <!-- Página 2 -->
+  <div id="pagina2" class="pagina">
+    <h1>Vai se fuder! Gostou do site? 😆</h1>
+  </div>
+
+  <script>
+    function irParaPagina2() {
+      document.getElementById("pagina1").classList.remove("ativa");
+      document.getElementById("pagina2").classList.add("ativa");
+    }
+  </script>
+
+</body>
+</html>
